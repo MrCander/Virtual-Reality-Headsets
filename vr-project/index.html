@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VR Headsets</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <nav>
+        <h2>VR WORLD</h2>
+        <ul>
+            <li><a href="#about">VR</a></li>
+            <li><a href="#devices">Шлемы</a></li>
+            <li><a href="#compare">Сравнение</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero-text">
+        <h1>Будущее виртуальной реальности</h1>
+        <p>Откройте для себя лучшие VR-шлемы нового поколения</p>
+        <a href="#devices" class="btn">Смотреть модели</a>
+    </div>
+</header>
+
+<section id="about" class="about">
+    <h2>Что такое виртуальная реальность?</h2>
+
+<p>
+Виртуальная реальность — это технология, позволяющая человеку полностью
+погрузиться в цифровое пространство. Сегодня VR активно используется
+в играх, обучении, медицине, архитектуре и даже в удалённой работе.
+</p>
+</section>
+
+<section id="devices" class="cards">
+
+    <div class="card">
+        <img src="images/pico-neo3.png">
+        <h3>Pico Neo 3</h3>
+        <button onclick="showInfo('neo3')">Подробнее</button>
+    </div>
+
+    <div class="card">
+        <img src="images/pico4.png">
+        <h3>Pico 4</h3>
+        <button onclick="showInfo('pico4')">Подробнее</button>
+    </div>
+
+    <div class="card">
+        <img src="images/pico4-ultra.png">
+        <h3>Pico 4 Ultra</h3>
+        <button onclick="showInfo('ultra')">Подробнее</button>
+    </div>
+
+    <div class="card">
+        <img src="images/quest2.png">
+        <h3>Meta Quest 2</h3>
+        <button onclick="showInfo('quest2')">Подробнее</button>
+    </div>
+
+    <div class="card">
+        <img src="images/quest3.png">
+        <h3>Meta Quest 3</h3>
+        <button onclick="showInfo('quest3')">Подробнее</button>
+    </div>
+
+</section>
+
+<section class="advantages">
+    <h2>Почему технология виртуальной реальности так важна?</h2>
+
+    <div class="adv-grid">
+        <div>Игровой опыт</div>
+        <div>Моделирование в 3д пространстве</div>
+        <div>Виртуальный фитнес</div>
+        <div>Удаленное сотрудничество</div>
+    </div>
+</section>
+
+<section id="compare">
+
+<h2>Сравнительная таблица</h2>
+
+<table>
+<tr>
+<th>Шлем</th>
+<th>Разрешение</th>
+<th>Процессор</th>
+<th>ОЗУ</th>
+<th>Память</th>
+<th>Аккумулятор</th>
+<th>Частота</th>
+<th>Вес</th>
+<th>Цена</th>
+</tr>
+
+<tr>
+<td>Pico Neo 3</td>
+<td>3664x1920</td>
+<td>Snapdragon XR2</td>
+<td>6 GB</td>
+<td>256 GB</td>
+<td>5300 mAh</td>
+<td>90Hz</td>
+<td>395g</td>
+<td>$399</td>
+</tr>
+
+<tr>
+<td>Pico 4</td>
+<td>4320x2160</td>
+<td>Snapdragon XR2</td>
+<td>8 GB</td>
+<td>128 / 256 GB</td>
+<td>5300 mAh</td>
+<td>90Hz</td>
+<td>295g</td>
+<td>$429</td>
+</tr>
+
+<tr>
+<td>Pico 4 Ultra</td>
+<td>4K+</td>
+<td>Snapdragon XR2 Gen 2</td>
+<td>12 GB</td>
+<td>256 / 512 GB</td>
+<td>5770 mAh</td>
+<td>90Hz</td>
+<td>304g</td>
+<td>$599</td>
+</tr>
+
+<tr>
+<td>Meta Quest 2</td>
+<td>1832x1920</td>
+<td>Snapdragon XR2</td>
+<td>6 GB</td>
+<td>128 / 256 GB</td>
+<td>3640 mAh</td>
+<td>120Hz</td>
+<td>503g</td>
+<td>$299</td>
+</tr>
+
+<tr>
+<td>Meta Quest 3</td>
+<td>2064x2208</td>
+<td>Snapdragon XR2 Gen 2</td>
+<td>8 GB</td>
+<td>128 / 512 GB</td>
+<td>4879 mAh</td>
+<td>120Hz</td>
+<td>515g</td>
+<td>$499</td>
+</tr>
+
+</table>
+
+</section>
+
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <h2 id="modalTitle"></h2>
+        <p id="modalText"></p>
+        <button onclick="closeModal()">Close</button>
+    </div>
+</div>
+
+<footer>
+   Проект VR-технологий 2026 :3
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
